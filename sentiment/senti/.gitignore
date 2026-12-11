@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+artifacts/
+data/raw/
+data/processed/*.csv
+!data/processed/.gitkeep
+*.sqlite3
+.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local

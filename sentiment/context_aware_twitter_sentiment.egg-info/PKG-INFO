@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: context-aware-twitter-sentiment
+Version: 0.1.0
+Summary: Research prototype for target-conditioned sentiment in social posts
+Requires-Python: >=3.10
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: uvicorn[standard]<1,>=0.30
+Requires-Dist: pydantic-settings<3,>=2.5
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: joblib<2,>=1.4
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: twscrape<0.22,>=0.21.1
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+Requires-Dist: httpx<1,>=0.27; extra == "dev"
+Requires-Dist: ruff<1,>=0.6; extra == "dev"
+Provides-Extra: neural
+Requires-Dist: torch<3,>=2.3; extra == "neural"
+Provides-Extra: transformers
+Requires-Dist: torch<3,>=2.3; extra == "transformers"
+Requires-Dist: transformers<5,>=4.44; extra == "transformers"
+Requires-Dist: datasets<5,>=3; extra == "transformers"
+Requires-Dist: accelerate<2,>=1; extra == "transformers"
